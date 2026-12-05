@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fut SG Sports: cartas de jogadores, times 7x7, presença e campeonato interno entre colegas da SG Sistemas.">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<title>Fut SG Sports</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/noticias.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><path transform="scale(.01)" d="M50 0C62 0 74 1.5 84 4L93 7.5C97 9 99 11 100 14L100 86C100 88 99 89.5 97 90.5L54 99C52 99.5 51 100 50 100C49 100 48 99.5 46 99L3 90.5C1 89.5 0 88 0 86L0 14C1 11 3 9 7 7.5L16 4C26 1.5 38 0 50 0Z"/></clipPath>
+<linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".35" stop-color="#d4a93a"/><stop offset=".65" stop-color="#f6dc7e"/><stop offset="1" stop-color="#a77d17"/></linearGradient>
+<linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#9aa6b2"/><stop offset=".7" stop-color="#e8edf2"/><stop offset="1" stop-color="#7f8b97"/></linearGradient>
+<linearGradient id="gCopper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d3ab"/><stop offset=".4" stop-color="#a6672f"/><stop offset=".7" stop-color="#e8c397"/><stop offset="1" stop-color="#8a5a2b"/></linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3eeff"/><stop offset=".4" stop-color="#6f8be0"/><stop offset=".7" stop-color="#bcd0fa"/><stop offset="1" stop-color="#4560c4"/></linearGradient>
+<linearGradient id="gTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6fff7"/><stop offset=".4" stop-color="#2fb5a8"/><stop offset=".7" stop-color="#9ff0e2"/><stop offset="1" stop-color="#0d8087"/></linearGradient>
+</defs></svg>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header>
+  <div class="brand" data-home role="link" tabindex="0" aria-label="Fut SG Sports: voltar ao início"><img class="lg" src="assets/img/logo-sg-sistemas.png" alt="SG Sistemas" width="49" height="34"><div class="logo">FUT <span>SG</span> SPORTS</div></div>
+  <nav role="tablist" aria-label="Seções do site">
+    <button role="tab" data-tab="jog" aria-selected="true" aria-controls="jog">Jogadores</button>
+    <button role="tab" data-tab="cri" aria-selected="false" aria-controls="cri">Criar carta</button>
+    <button role="tab" data-tab="pre" aria-selected="false" aria-controls="pre">Bora pro jogo</button>
+    <button role="tab" data-tab="tim" aria-selected="false" aria-controls="tim">Montar time</button>
+    <button role="tab" data-tab="res" aria-selected="false" aria-controls="res">Resultados</button>
+    <button role="tab" data-tab="mel" aria-selected="false" aria-controls="mel">Melhores do Cartola</button>
+    <button role="tab" data-tab="com" aria-selected="false" aria-controls="com">Comparar</button>
+    <button role="tab" data-tab="jgs" aria-selected="false" aria-controls="jgs">Jogos</button>
+    <button role="tab" data-tab="cam" aria-selected="false" aria-controls="cam">Campeonato SG</button>
+    <button role="tab" data-tab="not" aria-selected="false" aria-controls="not">Últimas Notícias</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section id="jog">
+  <h1 style="font:800 32px 'Barlow Condensed';margin:0 0 12px">Todos os jogadores <small id="cnt" style="font:500 15px Barlow;color:var(--mut)"></small></h1>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Buscar nome ou letra" aria-label="Buscar jogador">
+    <select id="fp" aria-label="Filtrar por posição"></select>
+    <select id="ft" aria-label="Filtrar por tipo de carta"><option value="">Todos os tipos</option><option value="bronze">Bronze</option><option value="prata">Prata</option><option value="ouro">Ouro</option><option value="especial">Especial</option><option value="teal">Verde-água</option><option value="icone">Ícone</option><option value="lenda">Lenda</option></select>
+    <select id="so" aria-label="Ordenar"><option value="r">Maior overall</option><option value="n">Nome A-Z</option></select>
+    <button class="btn" id="nova">Nova carta</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="cri" hidden>
+  <h2>Criar carta</h2>
+  <div class="form">
+    <div class="fields" id="fields">
+      <label class="t">Nome ou apelido<input id="f_n" maxlength="22" placeholder="Ex.: Fatarelli" autocomplete="off"></label>
+      <label class="ckl"><input type="checkbox" id="f_cs"><span>Tenho autorização da pessoa para usar a foto dela neste site (obrigatório para salvar com foto).</span></label>
+      <label class="t">Foto<input id="f_i" type="file" accept="image/*"></label>
+      <label>Remover fundo<input id="f_k" type="range" min="0" max="100" value="0"><output></output></label>
+      <p class="hint">Dica: com fundo liso (parede ou céu), suba o controle de Remover fundo até o jogador aparecer recortado.</p>
+      <label>Overall<input id="f_r" type="range" min="40" max="99" value="60"><output></output></label>
+      <label class="t">Posição<select id="f_p"></select></label>
+      <label class="t">Tipo da carta<select id="f_t"><option value="bronze">Bronze</option><option value="prata">Prata</option><option value="ouro">Ouro</option><option value="especial">Especial (azul)</option><option value="teal">Verde-água</option><option value="icone">Ícone (branco e dourado)</option><option value="lenda">Lenda (preto e dourado)</option></select></label>
+      <label>Camisa<input id="f_c" type="number" min="1" max="99" value="10" aria-describedby="nuw"><span></span></label>
+      <div id="nuw" class="nuw" role="alert" hidden></div>
+      <label>Altura (m)<input id="f_h" type="number" min="1.4" max="2.2" step="0.01" placeholder="1,75"><span></span></label>
+      <label class="t">Time (clube)<input id="f_cl" list="clubs" maxlength="30" placeholder="Ex.: Corinthians, Paris Saint-Germain" autocomplete="off"></label>
+      <datalist id="clubs"></datalist>
+      <label class="t">Escudo (imagem)<input id="f_cr" type="file" accept="image/*"></label>
+      <p class="hint">Sem imagem, o site desenha o escudo com as cores e as iniciais do time (digite qualquer time). Escudos oficiais são marcas registradas: envie uma imagem só se você tiver direito de usá-la.</p>
+      <label class="t">Melhor perna<select id="f_f"><option value="D">Direita</option><option value="E">Esquerda</option></select></label>
+      <div id="sl" style="display:grid;gap:12px"></div>
+      <label>Habilidades<input id="f_s" type="range" min="1" max="5" value="1"><output></output></label>
+      <label>Perna fraca<input id="f_w" type="range" min="1" max="5" value="1"><output></output></label>
+      <p class="hint">Na carta, a caixinha da direita mostra a melhor perna (D ou E) e habilidades · perna fraca.</p>
+      <div class="bar" style="margin:4px 0 0"><button class="btn" id="save">Salvar carta</button><button class="btn g" id="rand">Atributos aleatórios</button><button class="btn g" id="rmimg">Tirar foto</button><button class="btn g" id="crx">Tirar escudo</button><button class="btn g" id="tocmp" hidden>Comparar</button><button class="btn d" id="del" hidden>Excluir</button></div>
+    </div>
+    <div class="prev"><div id="pv"></div><small style="color:var(--mut)">Prévia ao vivo</small></div>
+  </div>
+</section>
+
+<section id="pre" hidden>
+  <h2>Bora pro jogo</h2>
+  <div class="pn"><p class="big" id="pwh"></p><p class="hint" id="pwp"></p>
+    <div class="bar" style="margin:10px 0 0"><label>Data e hora <input type="datetime-local" id="gw"></label><label>Local <input id="gp" maxlength="60" placeholder="Ex.: Quadra do clube"></label><label>Vagas <input type="number" id="gl" min="2" max="50" style="width:90px"></label></div>
+    <div class="bar" id="qd" style="margin:10px 0 0"><span class="hint">Dia do jogo:</span><button class="btn g" data-d="5">Sexta</button><button class="btn g" data-d="6">Sábado</button><button class="btn g" data-d="1">Segunda</button></div></div>
+  <div class="bar"><label>Quem é você? <select id="me"></select></label><button class="btn" id="vou">Vou</button><button class="btn g" id="nvou">Não vou</button><button class="btn" id="eqb">Equilibrar times com os confirmados</button></div>
+  <div class="cols3"><div><h3>Confirmados <small id="pcn"></small></h3><ul id="pc"></ul></div><div><h3>Fila de espera</h3><ul id="pw2"></ul></div><div><h3>Não vão</h3><ul id="po"></ul></div></div>
+  <p class="hint" style="margin-top:14px">Sem login: cada pessoa escolhe o próprio nome. Combinem de não marcar presença por outra pessoa. Quando alguém cancela, o primeiro da fila de espera é confirmado automaticamente.</p>
+</section>
+
+<section id="tim" hidden>
+  <h2>Montar time</h2>
+  <div class="bar"><button class="btn" id="eqt">Equilibrar times (confirmados)</button><button class="btn g" id="auto">Montar automático (melhores)</button><button class="btn g" id="clr">Limpar campo</button></div>
+  <div class="tps" id="tps"></div>
+  <div class="tb">
+    <div class="pw"><div class="pitch" id="pitch"></div></div>
+    <aside class="sidep" aria-label="Escolher jogadores"><div class="bar" style="margin:0"><input id="psq" type="search" placeholder="Buscar jogador" aria-label="Buscar jogador" style="flex:1;min-width:0"><select id="psg" aria-label="Filtrar por posição"><option value="">Todas</option><option value="GOL">Goleiros</option><option value="DEF">Defensores</option><option value="MEI">Meio-campo</option><option value="ATA">Atacantes</option></select></div><p class="hint" id="psh"></p><div class="pl2" id="plist"></div></aside>
+  </div>
+  <p class="sub">Cada time pode ter de 4 a 11 jogadores. Toque em uma vaga do campo e depois em um jogador, ou arraste a carta até a vaga. Para tirar alguém, use o X vermelho.</p>
+</section>
+
+<section id="res" hidden>
+  <h2>Resultados da semana</h2>
+  <p class="hint" id="rnx"></p>
+  <div class="pn"><div class="bar" style="margin:0"><label>Data do jogo <input type="date" id="rd"></label><label>Time A <input id="ra" maxlength="30"></label><label>Gols <input type="number" id="rga" min="0" value="0" style="width:80px" aria-label="Gols do Time A"></label><label>Gols <input type="number" id="rgb" min="0" value="0" style="width:80px" aria-label="Gols do Time B"></label><label>Time B <input id="rb" maxlength="30"></label></div>
+    <div class="bar" style="margin:10px 0 0"><label>Observação <input id="rnote" maxlength="80" placeholder="Ex.: jogo de sábado"></label><button class="btn" id="rsave">Salvar resultado</button></div></div>
+  <div id="rl"></div>
+</section>
+
+<section id="mel" hidden>
+  <h2>Melhores do Cartola</h2>
+  <div class="bar"><select id="mk" aria-label="Categoria"><option value="r">Overall</option><option value="0">RIT (ritmo)</option><option value="1">CHU (chute)</option><option value="2">PAS (passe)</option><option value="3">DRI (drible)</option><option value="4">DEF (defesa)</option><option value="5">FIS (físico)</option><option value="h">Habilidades</option><option value="w">Perna fraca</option></select>
+  <select id="mg" aria-label="Posição"><option value="">Todas as posições</option><option value="GOL">Goleiros</option><option value="DEF">Defensores</option><option value="MEI">Meio-campo</option><option value="ATA">Atacantes</option></select></div>
+  <div class="pod" id="pod"></div><div id="rkl"></div>
+</section>
+
+<section id="com" hidden>
+  <h2>Comparar jogadores</h2>
+  <div class="bar" style="justify-content:center"><select id="ca" aria-label="Jogador 1"></select><span style="color:var(--mut)">contra</span><select id="cb" aria-label="Jogador 2"></select></div>
+  <div class="cmp" id="cmc"></div><div id="cmr"></div>
+</section>
+
+<section id="jgs" hidden>
+  <h2>Jogos e brincadeiras</h2>
+  <div class="bar" id="gb"><button class="btn" data-g="sor">Sorteio de times</button><button class="btn g" data-g="pac">Abrir pacote</button><button class="btn g" data-g="bat">Batalha de cartas</button></div>
+  <div id="g_sor">
+    <p class="hint">Marque quem veio jogar hoje (de 8 a 22 pessoas). O site divide em dois times e monta o campo.</p>
+    <div class="bar"><input id="sq" type="search" placeholder="Buscar" aria-label="Buscar jogador"><strong id="sn">0 presentes</strong><button class="btn" id="sbal">Sortear equilibrado</button><button class="btn g" id="sran">Sortear aleatório</button><button class="btn g" id="sclr">Desmarcar todos</button></div>
+    <div class="chk" id="chk"></div>
+  </div>
+  <div id="g_pac" hidden><div class="pkp" id="pkp" aria-hidden="true">SG</div><div class="bar" style="justify-content:center"><button class="btn" id="pkb">Abrir pacote</button></div><p class="sub" id="pkt" style="text-align:center" aria-live="polite"></p><div class="cmp" id="pkc"></div></div>
+  <div id="g_bat" hidden><div id="btm"></div><div class="bar" style="justify-content:center"><button class="btn g" id="brs">Zerar placar</button></div></div>
+</section>
+
+<section id="cam" hidden>
+  <h2>Campeonato SG <input id="cy" type="number" min="2020" max="2100" style="width:100px;font-size:20px" aria-label="Ano do campeonato"></h2>
+  <div class="chg">
+    <div><h3>Classificação</h3><div class="pw"><table id="tb"></table></div></div>
+    <div><h3>Equipes</h3><div id="ctm"></div>
+      <div class="bar"><button class="btn g" id="cadd">Adicionar equipe</button><select id="cmod" aria-label="Formato"><option value="1">Turno único</option><option value="2">Ida e volta</option></select><button class="btn" id="cgen">Gerar rodadas</button></div></div>
+  </div>
+  <h3>Jogos</h3><div id="fx"></div>
+</section>
+<section id="not" hidden>
+  <div class="nt-topo"><h2>Últimas Notícias</h2><span id="noticias-status" aria-live="polite"></span></div>
+  <div id="noticias-lista"><p class="nt-vazio">Carregando notícias…</p></div>
+  <p class="hint" style="margin-top:14px">Notícias de futebol fornecidas pela Currents API. Atualiza sozinho a cada 5 minutos. Os links abrem o site de cada veículo.</p>
+</section>
+</main>
+
+<footer>
+  <p>Fut SG Sports é uma brincadeira interna entre colegas. As notas e as cartas não avaliam o desempenho profissional de ninguém. Marcas e nomes de empresas citados pertencem aos seus titulares e aparecem apenas para identificação.</p>
+  <p><a href="privacidade.html">Privacidade e LGPD</a> · <a href="termos.html">Termos de uso</a> · <a href="privacidade.html#armazenamento">Cookies e armazenamento</a></p>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="aviso" role="region" aria-label="Aviso de privacidade" hidden><p>Este site não usa cookies de rastreamento nem anúncios. Ele guarda os dados do jogo no armazenamento do seu navegador (e no servidor da empresa, se estiver ativado). <a href="privacidade.html#armazenamento">Saiba mais</a></p><button class="btn" id="aok">Entendi</button></div>
+
+<script src="assets/js/dados-iniciais.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/noticias.js"></script>
+</body>
+</html>
